@@ -15,7 +15,7 @@
   "MD035": { "style": "---" },
   "MD041": true,
   "MD044": {
-    "names": ["GitHub", "GitLab", "WorkBuddy", "README", "GitHub Actions"],
+    "names": ["GitHub", "GitLab", "WorkBuddy", "README", "GitHub Actions", "hello-workbuddy"],
     "code_blocks": false
   },
   "MD049": { "style": "underscore" },
