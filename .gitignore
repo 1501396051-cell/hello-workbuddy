@@ -1,3 +1,6 @@
 # 自动忽略 .git 与 .gitlab 目录
 .git/
 .gitlab/
+
+# 忽略 GitLab CI 配置文件
+.gitlab-ci.yml
