@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Repo sanity check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check required files
+        run: |
+          test -f README.md
+          test -f .gitignore
+          echo "README.md and .gitignore both exist"
+
+      - name: Check .gitignore rules
+        run: |
+          grep -qx '\.git/' .gitignore
+          grep -qx '\.gitlab/' .gitignore
+          grep -qx '\.gitlab-ci.yml' .gitignore
+          echo ".gitignore rules are in place"
+
+      - name: Done
+        run: echo "CI passed"
