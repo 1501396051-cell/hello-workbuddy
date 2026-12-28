@@ -28,5 +28,12 @@ jobs:
           grep -qx '\.gitlab-ci.yml' .gitignore
           echo ".gitignore rules are in place"
 
+      - name: Markdown lint
+        uses: DavidAnson/markdownlint-cli2-action@v19
+        with:
+          globs: |
+            README.md
+            **/*.md
+
       - name: Done
         run: echo "CI passed"
