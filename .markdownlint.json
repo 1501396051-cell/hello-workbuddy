@@ -1,0 +1,23 @@
+{
+  "default": true,
+  "MD003": { "style": "atx" },
+  "MD004": { "style": "dash" },
+  "MD007": { "indent": 2 },
+  "MD013": {
+    "line_length": 80,
+    "heading_line_length": 80,
+    "code_blocks": false,
+    "tables": false
+  },
+  "MD024": { "siblings_only": false },
+  "MD029": { "style": "one_or_ordered" },
+  "MD033": true,
+  "MD035": { "style": "---" },
+  "MD041": true,
+  "MD044": {
+    "names": ["GitHub", "GitLab", "WorkBuddy", "README", "GitHub Actions"],
+    "code_blocks": false
+  },
+  "MD049": { "style": "underscore" },
+  "MD050": { "style": "asterisk" }
+}
