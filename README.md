@@ -19,6 +19,16 @@
 - 试试 GitHub Actions，让仓库自动跑点小任务
 - 把平时练手的代码、笔记慢慢搬进来
 
+## 更新记录
+
+### 2026-12-28：CI 升级至 Node 24 运行时
+
+- 升级 `actions/checkout`：v4 → v7。
+- 升级 `DavidAnson/markdownlint-cli2-action`：v19 → v25。
+- 原因：消除 Actions 日志中的 Node.js 20 弃用警告。
+- 验证：CI #5 全部 8 个步骤通过，annotations 为空。
+- 影响：基础检查与严格 markdownlint 检查继续生效，流程不变。
+
 ---
 
 由 WorkBuddy 于 2026-12-28 初始化。
